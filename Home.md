@@ -1,0 +1,1 @@
+![](https://github.com/smangul1/raritet/blob/master/raritet.logo.png)
